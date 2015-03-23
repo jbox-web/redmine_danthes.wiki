@@ -1,3 +1,9 @@
+#### Requirements
+
+* Ruby 2.0.x
+* a working [Redmine](http://www.redmine.org/) installation
+* a working Redis server
+
 #### Basic install :
 
 Assuming that you have Redmine installed :

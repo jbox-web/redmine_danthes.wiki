@@ -45,7 +45,7 @@ Add this outside of ```server``` section :
       ''      close;
     }
 
-## Start d'Anthès/Faye!
+#### Start d'Anthès/Faye!
 
     root# su - redmine
     redmine$ cd REDMINE_ROOT

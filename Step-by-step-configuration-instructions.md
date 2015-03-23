@@ -53,4 +53,4 @@ Add this outside of ```server``` section :
 
 You're done!
 
-Now you may need to add your own notifications channels and events, see [here]()!
+Now you may need to add your own notifications channels and events, see [here](https://github.com/jbox-web/redmine_danthes/wiki/For-Redmine-plugin-developers)!

@@ -17,8 +17,14 @@ redmine$ git checkout 0.2.3
 # Then Redmine d'Anthes plugin
 redmine$ cd REDMINE_ROOT/plugins
 redmine$ git clone https://github.com/jbox-web/redmine_danthes.git
-redmine$ cd redmine_jenkins/
+redmine$ cd redmine_danthes/
 redmine$ git checkout 1.0.0
+
+# Copy Danthes config file to Redmine config dir
+redmine$ cp config/danthes*.yml ../../config/
+
+# Copy ```danthes.ru``` Rack script to Redmine root dir
+redmine$ cp danthes.ru ../../
 
 # Install gems
 redmine$ cd REDMINE_ROOT/
@@ -26,12 +32,4 @@ redmine$ bundle install --without development test
 
 ## After install the plugin, start Redmine!
 
-```
-
-
-I got a problem, when using apache2, passenger and git-gems, like this: http://stackoverflow.com/questions/6648870/is-not-checked-out-bundle-install-does-not-fix-help
-
-```sh
-# in case you are running apache2 with passenger, try this:
-redmine$ bundle install --deployment
 ```

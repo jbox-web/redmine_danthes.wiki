@@ -6,7 +6,7 @@ You will have to set a secret to secure your connection with Faye and the Redmin
 
 You **must** also configure your webserver to redirect Faye requests :
 
-Nginx config :
+### Nginx config :
 
 Add this in ```server``` section :
 

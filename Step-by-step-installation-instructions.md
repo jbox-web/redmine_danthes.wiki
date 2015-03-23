@@ -39,3 +39,5 @@ redmine$ bundle install --without development test
 ## After install the plugin, start Redmine!
 
 ```
+
+Now [configuration](https://github.com/jbox-web/redmine_danthes/wiki/Step-by-step-configuration-instructions)!

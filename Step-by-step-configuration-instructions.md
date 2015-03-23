@@ -44,3 +44,9 @@ Add this outside of ```server``` section :
       default upgrade;
       ''      close;
     }
+
+## Start d'Anthès/Faye!
+
+    root# su - redmine
+    redmine$ cd REDMINE_ROOT
+    redmine$ rackup danthes.ru -s thin -E production

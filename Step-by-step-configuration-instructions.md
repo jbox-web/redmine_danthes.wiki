@@ -50,3 +50,7 @@ Add this outside of ```server``` section :
     root# su - redmine
     redmine$ cd REDMINE_ROOT
     redmine$ rackup danthes.ru -s thin -E production
+
+You're done!
+
+Now you may need to add your own notifications channels and events, see [here]()!

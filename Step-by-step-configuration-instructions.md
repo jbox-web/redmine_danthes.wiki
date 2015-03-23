@@ -1,6 +1,6 @@
 #### Configuration :
 
-You **must** configure d'Anthès by editing ```config/danthes.yml``` file.
+You **must** configure d'Anthès by editing ```<redmine root>/config/danthes.yml``` file.
 
 You will have to set a secret to secure your connection with Faye and the Redmine url (for instance http://redmine.example.net).
 
